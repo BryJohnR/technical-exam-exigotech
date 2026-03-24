@@ -797,6 +797,9 @@ h2 {
 }
 
 .testimonial-text {
+  background: url(./assets/icons/SVG/testi.svg);
+  background-repeat: no-repeat;
+  background-position: left bottom;
   color: #555;
   font-size: 1.6rem;
   line-height: 1.8;
